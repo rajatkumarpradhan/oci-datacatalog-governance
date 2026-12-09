@@ -1,0 +1,8 @@
+# Copy to terraform.tfvars and fill in. Never commit terraform.tfvars.
+region            = "ap-mumbai-1"
+tenancy_ocid      = "ocid1.tenancy.oc1..example"
+compartment_ocid  = "ocid1.compartment.oc1..example"
+namespace         = "examplenamespace"
+catalog_dns_zone  = "catalog.example.com"
+db_user           = "ADMIN"
+asset_uri         = "jdbc:oracle:thin:@appdb_high"
