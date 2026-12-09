@@ -1,0 +1,12 @@
+{
+  "_comment": "SIMULATED sample metadata governance document, hand-written to demo the auditor. Not an exported OCI object.",
+  "catalog": {"private_endpoint": true, "metastore": true},
+  "asset": {"type_key": "DATABASE", "harvested": true},
+  "columns": [
+    {"name": "order_id", "tags": ["BUSINESS_KEY"]},
+    {"name": "customer_email", "tags": ["PII"]},
+    {"name": "total_amount", "tags": ["FINANCE"]}
+  ],
+  "glossary": {"linked_columns": 3, "total_columns": 3},
+  "connection": {"type_key": "ORACLE_ADB", "properties": {"username": "ADMIN"}}
+}
